@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tahfiz-ul-Quran Academy</title>
+
+<style>
+
+/* BODY */
+body {
+margin:0;
+font-family:'Poppins', sans-serif;
+background: linear-gradient(135deg,#061d2c,#020b15);
+color:white;
+scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:20px;
+font-size:26px;
+color:#FFD700;
+font-weight:bold;
+letter-spacing:2px;
+animation:fadeDown 1s ease;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:100px 20px;
+background: url('https://images.unsplash.com/photo-1609599006353-e629aaabfeae') no-repeat center/cover;
+position:relative;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+position:relative;
+z-index:1;
+animation:fadeUp 1.2s ease;
+}
+
+/* 🔥 BIG HEADING + ANIMATION */
+.hero h1{
+font-size:65px;
+color:#FFD700;
+animation:glow 2s infinite alternate;
+}
+
+/* TEXT */
+.hero p{
+font-size:18px;
+color:#ddd;
+}
+
+/* 🔥 BIG BUTTON + ANIMATION */
+.btn{
+background:#FFD700;
+color:black;
+padding:16px 32px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+transition:0.3s;
+animation:pop 1.2s ease;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.1);
+box-shadow:0 0 15px rgba(255,215,0,0.7);
+}
+
+/* SECTION (SCROLL ANIMATION) */
+.section{
+padding:60px 20px;
+text-align:center;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.section h2{
+color:#FFD700;
+margin-bottom:20px;
+}
+
+/* CARDS */
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+margin:10px;
+padding:20px;
+border-radius:15px;
+width:250px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+background:rgba(255,215,0,0.1);
+}
+
+/* VIDEO */
+video{
+border-radius:10px;
+margin-top:20px;
+}
+
+/* CTA */
+.cta{
+background:linear-gradient(45deg,#FFD700,#b89600);
+color:black;
+padding:50px 20px;
+animation:fadeUp 1.2s ease;
+}
+
+/* CONTACT */
+.contact p{
+margin:5px;
+}
+
+/* WHATSAPP (ANIMATED) */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px;
+border-radius:50%;
+font-size:22px;
+color:white;
+text-decoration:none;
+animation:bounce 2s infinite;
+}
+
+/* FOOTER */
+footer{
+background:#020b15;
+padding:15px;
+text-align:center;
+color:#aaa;
+}
+
+/* 🔥 ANIMATIONS */
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px rgba(255,215,0,0.5);}
+to{text-shadow:0 0 25px rgba(255,215,0,1);}
+}
+
+@keyframes pop{
+0%{transform:scale(0);}
+100%{transform:scale(1);}
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+/* MOBILE */
+@media(max-width:600px){
+.hero h1{font-size:32px;}
+.card{width:90%;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Tahfiz-ul-Quran Academy
+</header>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-content">
+<h1>Learn Quran Online</h1>
+<p>For Kids, Adults & Reverts</p>
+<p>Learn Quran Anytime, Anywhere</p>
+<br>
+
+<a class="btn" href="https://wa.me/923706104097?text=Assalamualaikum I want to start Free Trial Classes">
+Start Free Trial
+</a>
+
+</div>
+</div>
+
+<!-- COURSES -->
+<div class="section">
+<h2>📚 Our Courses</h2>
+<div class="grid">
+<div class="card">Noorani Qaida</div>
+<div class="card">Nazra Quran</div>
+<div class="card">Quran with Tajweed</div>
+<div class="card">Hifz-ul-Quran</div>
+<div class="card">Islamic Studies</div>
+<div class="card">Daily Duas</div>
+<div class="card">Namaz Training</div>
+<div class="card">Masnoon Duas</div>
+<div class="card">Basic Islamic Education</div>
+</div>
+</div>
+
+<!-- WHY -->
+<div class="section">
+<h2>🌟 Why Choose Us?</h2>
+<div class="grid">
+<div class="card">Male & Female Teachers</div>
+<div class="card">One-to-One Classes</div>
+<div class="card">Worldwide Timings</div>
+<div class="card">Friendly Environment</div>
+<div class="card">Qualified Teachers</div>
+<div class="card">Flexible Schedule</div>
+<div class="card">Monthly Progress</div>
+</div>
+</div>
+
+<!-- VIDEO -->
+<div class="section">
+<h2>🎥 Watch Our Classes</h2>
+<video controls width="300">
+<source src="your-video-link.mp4">
+</video>
+</div>
+
+<!-- CTA -->
+<div class="cta">
+<h2>🎁 Free Trial Available</h2>
+<p>Start your child’s Quran journey today</p>
+</div>
+
+<!-- CONTACT -->
+<div class="section contact">
+<h2>📞 Contact</h2>
+<p>📱 +92 370 6104097</p>
+<p>📧 tahfizulquranacademy@gmail.com</p>
+</div>
+
+<a class="whatsapp" href="https://wa.me/923706104097?text=Assalamualaikum I want Free Trial">💬</a>
+
+<footer>
+Helping Muslim Families Connect With The Quran<br>
+© 2026 Tahfiz-ul-Quran Academy
+</footer>
+
+<script>
+
+/* SCROLL REVEAL */
+const sections = document.querySelectorAll('.section');
+
+window.addEventListener('scroll', () => {
+sections.forEach(sec => {
+const top = sec.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+sec.classList.add('show');
+}
+});
+});
+
+</script>
+
+</body>
+</html>
